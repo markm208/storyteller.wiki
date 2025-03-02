@@ -1,4 +1,4 @@
-# Storyteller: Documentation
+# Storyteller: Docs
 
 **Storyteller** is a **programming language-independent** editor plugin that generates web pages to **recreate and animate entire programming sessions**. Developers can **play back** their work and add **comments** to describe the evolution of their code. Playbacks are simple web pages that can be easily shared with others.
 
