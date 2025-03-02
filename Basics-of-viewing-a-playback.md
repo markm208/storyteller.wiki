@@ -1,4 +1,4 @@
-# How to View a Code Playback
+# How to View a Code Playback Video
 
 [<img width="600" alt="image" src="https://github.com/user-attachments/assets/32c22e88-e72e-4bb2-9e9d-eeadaa11baad" />](https://youtu.be/uYbHqCNjVDM)
 
