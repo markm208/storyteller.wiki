@@ -3,7 +3,7 @@ Storyteller is a programming language independent editor plugin that generates w
 
 [<img width="600" alt="image" src="https://github.com/user-attachments/assets/32c22e88-e72e-4bb2-9e9d-eeadaa11baad" />](https://youtu.be/uYbHqCNjVDM)
 
-[How to View a Code Playback](https://youtu.be/uYbHqCNjVDM)
+[How to View a Code Playback Video (8:40)](https://youtu.be/uYbHqCNjVDM)
 
 The author of a playback can use it to reflect on their work to understand what went well and what didn't. They can create a narrative about how and why the code evolved the way it did. Collections of these playbacks can be used:
 
@@ -32,7 +32,4 @@ Below are some links to resources to help learn about Storyteller. There are res
 - [Editing a comment](https://markm208.github.io/storyteller/editComment.html)
 - [Editing a playback](https://markm208.github.io/storyteller/editPlayback.html)
 - [How to write a good playback](https://markm208.github.io/storyteller/writingGoodPlaybacks.html)
-
-## Other Features
-- [Simple version control](https://markm208.github.io/storyteller/versionControl.html)
 - [Ignoring files](https://markm208.github.io/storyteller/ignore.html)
