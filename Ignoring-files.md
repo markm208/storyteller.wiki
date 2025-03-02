@@ -1,0 +1,1 @@
+[Ignoring files](https://github.com/markm208/storyteller/wiki/)
