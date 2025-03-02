@@ -22,6 +22,7 @@ It contains:
 - A **tab** for each file in the playback
 - **Playback controls**
 - **Developer information**
+- **Search Bar**
 
 A playback shows the evolution of code along with comments explaining how and why the code is changing over time. A developer can create a playback with a series of comments that tell the story of how their code evolved.
 
