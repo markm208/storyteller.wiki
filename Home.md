@@ -31,5 +31,5 @@ Below are some links to resources to help learn about Storyteller. There are res
 - [Sharing a playback](https://markm208.github.io/storyteller/share.html)
 - [Editing a comment](https://markm208.github.io/storyteller/editComment.html)
 - [Editing a playback](https://markm208.github.io/storyteller/editPlayback.html)
-- [How to write a good playback](https://markm208.github.io/storyteller/writingGoodPlaybacks.html)
 - [Ignoring files](https://markm208.github.io/storyteller/ignore.html)
+- [**How to write a good playback**](https://markm208.github.io/storyteller/writingGoodPlaybacks.html)
