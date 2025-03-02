@@ -10,11 +10,11 @@
 The **author** of a playback can use it to reflect on their work, understanding what went well and what didn’t. They can create a **narrative** about how and why their code evolved the way it did. 
 
 Collections of playbacks can be used for:
-- **Programming book/tutorial replacement** – These are a great way to show others how you think about writing code
+- **Programming tutorial/video/book replacement** – These are a great way to show others how you think about writing code
 - **Team learning resources** – A shared code blog for team members
 - **Code review preparation** – Reviewing changes with full context
 - **Version control documentation** – Supplementing commit messages
-- **Technical presentations** – Showcasing code as the main focus
+- **Technical presentations** – Showcasing your code to others
 
 ### Learning Resources
 There are resources on this page to help you get started with **Storyteller**. 
