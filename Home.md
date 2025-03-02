@@ -1,7 +1,7 @@
 # Storyteller: Docs
 Storyteller is a programming language independent editor plugin that generates web pages that recreate and animate entire programming sessions. Developers can playback their work and add comments to describe the evolution of their code. Playbacks are simple web pages that can easily be shared with others.
 
-[<img width="600" alt="image" src="https://github.com/user-attachments/assets/32c22e88-e72e-4bb2-9e9d-eeadaa11baad" />](https://youtu.be/uYbHqCNjVDM)
+[<img width="600" alt="image" src="https://github.com/user-attachments/assets/bc34c863-8652-47e7-a1b2-253247e00c7c" />](https://youtu.be/uYbHqCNjVDM)
 
 [How to View a Code Playback Video (8:40)](https://youtu.be/uYbHqCNjVDM)
 
