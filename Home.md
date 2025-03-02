@@ -18,5 +18,6 @@ Collections of playbacks can be used for:
 
 ### Learning Resources
 There are resources on this page to help you get started with **Storyteller**. 
-- **How to view playbacks**
-- **Creating playbacks**
+- **Viewing a Code Playback**
+- **Creating Your Own Code Playbacks**
+
