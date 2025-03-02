@@ -1,0 +1,1 @@
+[Managing Developers](https://github.com/markm208/storyteller/wiki/)
