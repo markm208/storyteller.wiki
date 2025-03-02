@@ -1,4 +1,3 @@
-# Storyteller: Docs
 Storyteller is a programming language independent editor plugin that generates web pages that recreate and animate entire programming sessions. Developers can playback their work and add comments to describe the evolution of their code. Playbacks are simple web pages that can easily be shared with others.
 
 [<img width="600" alt="image" src="https://github.com/user-attachments/assets/32c22e88-e72e-4bb2-9e9d-eeadaa11baad" />](https://youtu.be/uYbHqCNjVDM)
@@ -16,10 +15,11 @@ The author of a playback can use it to reflect on their work to understand what 
 Below are some links to resources to help learn about Storyteller. There are resources that show how to use the tool to view playbacks. There are resources that describe how to use the editor and how to create playbacks. 
 
 ## Viewing a Playback
-- [Basics of viewing a playback](https://github.com/markm208/storyteller/wiki/Basics-of-viewing-a-playback)
-- [Downloading the code in a playback](https://github.com/markm208/storyteller/wiki/Downloading-the-Code-in-a-Playback)
-- [Filtering a playback](https://markm208.github.io/storyteller/filter.html)
-- [Other options and features](https://markm208.github.io/storyteller/options.html)
+- [Basics of Viewing a Playback](https://github.com/markm208/storyteller/wiki/Basics-of-viewing-a-playback)
+- [Downloading the Code in a Playback](https://github.com/markm208/storyteller/wiki/Downloading-the-Code-in-a-Playback)
+- [AI Tutor](https://markm208.github.io/storyteller/filter.html)
+- [Searching in a Playback](https://markm208.github.io/storyteller/filter.html)
+- [Other options and Features](https://markm208.github.io/storyteller/options.html)
 
 ## Creating a Playback
 - [Installing Storyteller](https://markm208.github.io/storyteller/install.html)
