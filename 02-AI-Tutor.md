@@ -1,9 +1,13 @@
 ## Embedded AI Tutor
 
-Some playbacks have an AI tutor embedded in them to answer viewer questions and to generate multiple choice questions based on the content in a comment. At any comment, a viewer can ask a question about the code and get an answer from an AI model. To increase engagement, a viewer can also ask the AI model to generate a question about the content in the current comment.
+Playbacks can include an **AI tutor** to assist viewers by answering questions and generating multiple-choice questions based on the content of the code and comments.
 
-This video shows the basic features:
+### AI Features
+- **Ask a question**: At any comment, a viewer can ask the AI a question about the code and receive an instant answer. This feature is great for viewers because the AI Tutor is infinitely patient and will answer any question you have about the code. It is like having the playback author right there with you!
+- **Generate a question**: To encourage engagement, viewers can prompt the AI to generate a multiple-choice question related to the content in the current comment. Viewers want to feel like they are understanding the material. These AI generated questions provide that feedback.
 
-[<img width="600" alt="image" src="https://github.com/user-attachments/assets/cb5655ec-ab75-47db-9b1e-18210c512895" />](https://youtu.be/9x4L_Gimvv4)
+### Demonstration Video
+[<img width="600" alt="Embedded AI Tutor Video" src="https://github.com/user-attachments/assets/cb5655ec-ab75-47db-9b1e-18210c512895" />](https://youtu.be/9x4L_Gimvv4)
 
-If you are serving code playbacks you will need access to your own API key. Please reach out to me for more information.
+### API Access
+If you are serving code playbacks from your own server, you will need access to your own **API key**. Please reach out to me for more details on enabling an AI tutor.
