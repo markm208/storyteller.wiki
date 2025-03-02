@@ -16,9 +16,9 @@ The author of a playback can use it to reflect on their work to understand what 
 Below are some links to resources to help learn about Storyteller. There are resources that show how to use the tool to view playbacks. There are resources that describe how to use the editor and how to create playbacks. 
 
 ## Viewing a Playback
-- [Basics of Viewing a Playback](https://github.com/markm208/storyteller/wiki/Basics-of-viewing-a-playback)
+- [Basics of Viewing a Playback](https://github.com/markm208/storyteller/wiki/01-Basics-of-viewing-a-playback)
 - [AI Tutor](https://github.com/markm208/storyteller/wiki/02-AI-Tutor)
-- [Downloading the Code in a Playback](https://github.com/markm208/storyteller/wiki/Downloading-the-Code-in-a-Playback)
+- [Downloading the Code in a Playback](https://github.com/markm208/storyteller/wiki/03-Downloading-the-Code-in-a-Playback)
 - [Searching in a Playback](https://github.com/markm208/storyteller/wiki/04-Searching-in-a-Playback)
 - [Blog Mode](https://github.com/markm208/storyteller/wiki/05-Blog-Mode)
 - [Other options and Features](https://markm208.github.io/storyteller/options.html)
