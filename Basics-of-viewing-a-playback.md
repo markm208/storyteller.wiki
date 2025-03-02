@@ -4,6 +4,8 @@
 
 [**How to View a Code Playback Video (8:40)**](https://youtu.be/uYbHqCNjVDM)
 
+A code playback is displayed as a single web page. All one needs to view a playback is a browser. There is no need to install anything.
+
 ## Title and Description
 
 Every playback has a **title** and a **description**. Upon loading, a **read time estimate** will appear next to the title for a few seconds. This helps the viewer gauge how long it will take to go through the playback. You can hover over the title at any time to see the read time estimate.
