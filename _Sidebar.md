@@ -1,4 +1,4 @@
-Storyteller: Docs
+[Storyteller: Docs](https://github.com/markm208/storyteller/wiki)
 * Viewing a Code Playback
   * [Basics of viewing a playback](https://github.com/markm208/storyteller/wiki/01-Basics-of-viewing-a-playback)
   * [AI Tutor](https://github.com/markm208/storyteller/wiki/02-AI-Tutor)
