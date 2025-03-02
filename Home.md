@@ -17,7 +17,7 @@ Below are some links to resources to help learn about Storyteller. There are res
 
 ## Viewing a Playback
 - [Basics of viewing a playback](https://github.com/markm208/storyteller/wiki/Basics-of-viewing-a-playback)
-- [Downloading the code in a playback](https://markm208.github.io/storyteller/download.html)
+- [Downloading the code in a playback](https://github.com/markm208/storyteller/wiki/Downloading-the-Code-in-a-Playback)
 - [Filtering a playback](https://markm208.github.io/storyteller/filter.html)
 - [Other options and features](https://markm208.github.io/storyteller/options.html)
 
