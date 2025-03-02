@@ -1,3 +1,5 @@
+## Embedded AI Tutor
+
 Some playbacks have an AI tutor embedded in them to answer viewer questions and to generate multiple choice questions based on the content in a comment. At any comment, a viewer can ask a question about the code and get an answer from an AI model. To increase engagement, a viewer can also ask the AI model to generate a question about the content in the current comment.
 
 This video shows the basic features:
