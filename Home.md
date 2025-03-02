@@ -20,7 +20,7 @@ Below are some links to resources to help learn about Storyteller. There are res
 - [AI Tutor](https://github.com/markm208/storyteller/wiki/02-AI-Tutor)
 - [Downloading the Code in a Playback](https://github.com/markm208/storyteller/wiki/Downloading-the-Code-in-a-Playback)
 - [Searching in a Playback](https://github.com/markm208/storyteller/wiki/04-Searching-in-a-Playback)
-- [Blog Mode](https://markm208.github.io/storyteller/filter.html)
+- [Blog Mode](https://github.com/markm208/storyteller/wiki/05-Blog-Mode)
 - [Other options and Features](https://markm208.github.io/storyteller/options.html)
 
 ## Creating a Playback
