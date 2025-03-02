@@ -1,1 +1,1 @@
-Brought to you by [Mark Mahoney](https://markm208.github.io/) [Email Me](mailto:markm208@gmail.com) [GitHub](https://github.com/markm208/) [LinkedIn](https://www.linkedin.com/in/drmarkmahoney/)
+Brought to you by [Mark Mahoney](https://markm208.github.io/) [Email](mailto:markm208@gmail.com) [GitHub](https://github.com/markm208/) [LinkedIn](https://www.linkedin.com/in/drmarkmahoney/)
