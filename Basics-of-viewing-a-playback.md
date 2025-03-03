@@ -81,7 +81,7 @@ Authors can create **rich comments** that include:
 - **Hand-drawn images**
 - **Screenshots**
 - **Audio/video clips**
-- ** Audio transcriptions of the comments**
+- **Audio transcriptions of the comments**
 - **Self-grading multiple-choice questions**
 - **Tags** to describe code changes
 
