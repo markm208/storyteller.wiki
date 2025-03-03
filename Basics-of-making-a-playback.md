@@ -29,6 +29,13 @@ This starts the playback in the **exact state of the code in the editor**, so yo
 
 **Tip:** While waiting until a feature is complete can be helpful, commenting **while writing code** often captures better insights. This feature makes it easy to add comments on the go.
 
+## Editing the Title
+- Click the **pencil icon** next to the title to edit it.
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9b8660a8-aaaf-425a-885a-dc162c1b2aee" />
+<br/>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/faa53bf0-0882-4333-b224-6fd14f25182b" />
+
 ## Adding Text
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/e2123a6c-37fa-4655-929f-bc05afa20150" />
