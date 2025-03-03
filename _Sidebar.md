@@ -14,5 +14,4 @@
   * ### [Ignoring files](https://github.com/markm208/storyteller/wiki/Ignoring-files)
   * ### [Sharing a playback](https://github.com/markm208/storyteller/wiki/Sharing-a-playback)
   * ### [Editing a comment](https://github.com/markm208/storyteller/wiki/Editing-a-comment)
-  * ### [Editing a playback](https://github.com/markm208/storyteller/wiki/Editing-a-playback)
   * ### [How to write a good playback](https://github.com/markm208/storyteller/wiki/How-to-write-a-good-playback)
