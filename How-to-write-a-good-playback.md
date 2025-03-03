@@ -31,13 +31,6 @@ Trying to **cover too much** can make a playback **confusing and overwhelming**.
 ## Playback Title and Description
 Choose a **clear and descriptive title** to set expectations.
 
-### Editing the Title
-- Click the **pencil icon** next to the title to edit it.
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/9b8660a8-aaaf-425a-885a-dc162c1b2aee" />
-<br/>
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/faa53bf0-0882-4333-b224-6fd14f25182b" />
-
 ### Writing a Good Description
 The **first comment** in a playback serves as the **description**. Click the **edit button** to update it.
 
