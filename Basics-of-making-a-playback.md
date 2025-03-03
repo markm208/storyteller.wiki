@@ -1,8 +1,12 @@
 ## Making a Comment
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/40a52b71-aa4c-4152-9d96-941ebb3cb43c" />
+[<img width="600" alt="image" src="https://github.com/user-attachments/assets/033d70fc-0137-47e1-a0c8-64cf5cd3a522" />](https://youtu.be/LITe23OkSm0)
+<br/>
+[Creating a Code Playback with the Storyteller VS Code Extension Video (15:24)](https://youtu.be/LITe23OkSm0)
 
 While viewing a playback, a comment can be added by **pausing** and adding **text, an image, or a video recording**. The comment will be stored at the pause point, and future playbacks will pause on it.
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/40a52b71-aa4c-4152-9d96-941ebb3cb43c" />
 
 ## Starting a Playback
 
