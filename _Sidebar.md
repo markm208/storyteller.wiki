@@ -11,7 +11,7 @@
   * ### [Managing Developers](https://github.com/markm208/storyteller/wiki/Managing-Developers)
   * ### [Working with the File System](https://github.com/markm208/storyteller/wiki/Working-with-the-file-system)
   * ### [Basics of Making a Playback](https://github.com/markm208/storyteller/wiki/Basics-of-making-a-playback)
-  * ### [Ignoring files](https://github.com/markm208/storyteller/wiki/Ignoring-files)
+  * ### [Ignoring Files](https://github.com/markm208/storyteller/wiki/Ignoring-files)
   * ### [Sharing a Playback](https://github.com/markm208/storyteller/wiki/Sharing-a-playback)
   * ### [Editing a Comment](https://github.com/markm208/storyteller/wiki/Editing-a-comment)
   * ### [How to Write a Good Playback](https://github.com/markm208/storyteller/wiki/How-to-write-a-good-playback)
