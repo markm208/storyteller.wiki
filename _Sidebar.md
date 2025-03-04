@@ -1,6 +1,6 @@
 # [Storyteller: Docs](https://github.com/markm208/storyteller/wiki)
 * ## Viewing a Code Playback
-  * ### [Basics of viewing a playback](https://github.com/markm208/storyteller/wiki/Basics-of-viewing-a-playback)
+  * ### [Basics of Viewing a Playback](https://github.com/markm208/storyteller/wiki/Basics-of-viewing-a-playback)
   * ### [AI Tutor](https://github.com/markm208/storyteller/wiki/AI-Tutor)
   * ### [Downloading the Code in a Playback](https://github.com/markm208/storyteller/wiki/Downloading-the-Code-in-a-Playback)
   * ### [Searching in a Playback](https://github.com/markm208/storyteller/wiki/Searching-in-a-Playback)
